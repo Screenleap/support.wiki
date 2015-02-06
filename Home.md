@@ -1,4 +1,4 @@
-Welcome to the Screenleap support wiki!
+Welcome to the Screenleap support wiki! Please see below for solutions to common issues.
 
 [[Browser Extension Troubleshooting Guide]]
 
