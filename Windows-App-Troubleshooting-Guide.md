@@ -1,0 +1,18 @@
+## Installation Issues
+
+## Startup Issues
+
+### The Windows app is taking a long time to start. My implementation sometimes times out before it starts.
+
+Each time the Windows app starts up, it checks to see if there is a new version. If there is, it will update itself before starting the screen share. If you are on a congested network or have a slow Internet connection, it may take a long time for the screen share to start up. The screen share will eventually start up however if this is the issue. 
+
+### I am getting a 5-0-0 error dialog when I try to start up the Windows app.
+
+A 5-0-0 means that the Windows app was unable to connect to the Screenleap servers so it wasn't able to start the screen share. 
+
+This can be caused by:
+* A proxy or firewall that is blocking access to our site
+* A misconfigured network 
+* The failure of the Windows app to detect the proxy setting
+
+## General Troubleshooting
