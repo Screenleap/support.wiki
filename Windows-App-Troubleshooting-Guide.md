@@ -10,7 +10,7 @@ If you are an API developer and you have set a time-out on your site to show an 
 
 ### I am getting a 5-0-0 error dialog when I try to start the Windows app.
 
-A 5-0-0 means that the Windows app was unable to connect to the Screenleap servers so it wasn't able to start the screen share. 
+A 5-0-0 means that the Windows app was unable to connect to the Screenleap servers and download the Screenleap.exe or ScreenShare.exe so it wasn't able to start the screen share. 
 
 This can be caused by:
 * A proxy or firewall that is blocking access to our site
