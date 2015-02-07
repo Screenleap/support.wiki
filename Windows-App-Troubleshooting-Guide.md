@@ -8,7 +8,7 @@ Each time the Windows app starts up, it checks to see if there is a new version.
 
 If you are an API developer and you have set a time-out on your site to show an error to your users, if your time-out is not long enough, it may get shown to your users prematurely.
 
-### I am getting a 5-0-0 error dialog when I try to start the Windows app.
+### I am getting a 5-0-0 error dialog when I try to run the Windows app.
 
 A 5-0-0 means that the Windows app was unable to connect to the Screenleap servers and download the Screenleap.exe or ScreenShare.exe so it wasn't able to start the screen share. 
 
