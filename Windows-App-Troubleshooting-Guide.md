@@ -21,4 +21,4 @@ Unsupported Configurations
 
 ### Unsupported Configurations
 
-Internet Explorer on a Windows computer without .Net installed that is behind a proxy that blocks the local web server
+Internet Explorer on a Windows computer without .NET installed that is behind a proxy that blocks localhost
