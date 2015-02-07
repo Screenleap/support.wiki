@@ -16,3 +16,9 @@ This can be caused by:
 * A proxy or firewall that is blocking access to our site
 * A misconfigured network 
 * The failure of the Windows app to detect the proxy setting
+
+Unsupported Configurations
+
+### Configurations not supported
+
+Internet Explorer on a Windows computer without .Net installed that is behind a proxy that blocks the local web server
