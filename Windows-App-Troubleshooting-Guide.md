@@ -19,6 +19,6 @@ This can be caused by:
 
 Unsupported Configurations
 
-### Configurations not supported
+### Unsupported Configurations
 
 Internet Explorer on a Windows computer without .Net installed that is behind a proxy that blocks the local web server
