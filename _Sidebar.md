@@ -1,3 +1,7 @@
+### API
+
+[[Windows App Components|API: Windows-App-Components]]
+
 ### Troubleshooting
 
 [[Browser Extension|Browser Extension Troubleshooting Guide]]
