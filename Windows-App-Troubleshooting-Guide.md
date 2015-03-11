@@ -17,7 +17,12 @@ This can be caused by:
 * A misconfigured network 
 * The failure of the Windows app to detect the proxy setting
 
-Unsupported Configurations
+### I am unable to start a screen share and I see "FATAL Failed to create session" in the app logs
+
+This means that you have a firewall or proxy server that is preventing the Windows app from connecting to the Screenleap servers. Please update the firewall to allow the following connections:  
+
+*.screenleap.com  
+*.joinscreen.com  
 
 ### Unsupported Configurations
 
