@@ -6,9 +6,9 @@
 
 You can get the current version of the Screenleap Mac app by going to:
 
-http://www.screenleap.com/share/win/version  
+http://www.screenleap.com/native/mac/version  
 
 You can get the current version of the ScreenShare Mac app by going to:  
 
-http://www.screenleap.com/share/win/version?origin=API  
+http://www.screenleap.com/native/mac/version?origin=API  
 
