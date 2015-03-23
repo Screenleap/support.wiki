@@ -33,9 +33,17 @@ To determine if this is the possible cause, check for something like the followi
 GET https://www2101.screenleap.com/api/v2/data/875776632/683997?isStart=true&ts=1426836661608 404 (Not Found)  
 
 Take a look at screenshare.log and check for the same screen share code. If the screenshare.log does not contain the same code, then this is likely the cause.  
-  
-
 
 ### Unsupported Configurations
 
 Internet Explorer on a Windows computer without .NET Framework installed that is behind a proxy that is blocking localhost
+
+## General Troubleshooting
+
+You can get the current version of the Screenleap Windows app by going to:  
+
+http://www.screenleap.com/share/win/version  
+
+You can get the current version of the ScreenShare Wndows app by going to:  
+
+http://www.screenleap.com/share/win/version?origin=API  
