@@ -24,6 +24,18 @@ This means that you have a firewall or proxy server that is preventing the Windo
 *.screenleap.com  
 *.joinscreen.com  
 
+### The screen share starts but the callback that the callback was successfully started was not called.
+  
+This is an edge case that happens mostly during testing, but if the screen share is starting but you are not receiving the successful start callback, then it is possible that you have a previous screen share still running. This can happen because it can sometimes take up to 10 seconds for the screen share to stop.  
+  
+To determine if this is the possible cause, check for something like the following in your browser console:  
+  
+GET https://www2101.screenleap.com/api/v2/data/875776632/683997?isStart=true&ts=1426836661608 404 (Not Found)  
+
+Take a look at screenshare.log and check for the same screen share code. If the screenshare.log does not contain the same code, then this is likely the cause.  
+  
+
+
 ### Unsupported Configurations
 
 Internet Explorer on a Windows computer without .NET Framework installed that is behind a proxy that is blocking localhost
