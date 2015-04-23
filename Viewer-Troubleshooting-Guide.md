@@ -1,4 +1,4 @@
-## API Issues
+## General
 
 ### What ports do I need to allow in my firewall to allow for viewing a screen share?
 
@@ -10,6 +10,8 @@ You need to allow the screenleap.com domain and all of its subdomains:
 
 http://*.screenleap.com/*  
 https://*.screenleap.com/*  
+
+## API Issues
 
 ### When I click on a link to an old viewer URL, I am told that the screen share could not be found. Shouldn't it report that the screen share has already ended?
 
