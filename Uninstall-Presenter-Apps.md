@@ -15,7 +15,7 @@ Below are instructions for completely removing the presenter apps so you can tes
 
 # Mac App
 
-1. Delete the **ScreenShare** app from the **~/Applications** directory.  
+1. Delete the **ScreenShare.app** app from the **~/Applications** directory.  
 2. Delete the **__aa** cookie.  
 
 # Windows App
