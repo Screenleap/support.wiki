@@ -28,6 +28,10 @@ This means that you have a firewall or proxy server that is preventing the Windo
   
 The ClickOnce app probably got corrupted. Delete the app from C:\Users\[username]\AppData\Local\Apps\2.0. The apps will be in folders with random alphanumeric characters. You can delete them all if you don't know which one to delete. Retry sharing your screen afterwards.  
   
+### I'm starting the Windows app from Internet Explorer and it is crashing on startup. It starts fine from other browsers  
+
+You should check to see if you have the Kensington Mouseworks app installed on their computer. Kensington Mouseworks has a bug that breaks all ClickOnce applications: http://blogs.msdn.com/b/winformsue/archive/2006/05/22/604103.aspx  
+
 ### The screen share starts but the callback that the callback was successfully started was not called.
   
 This is an edge case that happens mostly during testing, but if the screen share is starting but you are not receiving the successful start callback, then it is possible that you have a previous screen share still running. This can happen because it can sometimes take up to 10 seconds for the screen share to stop.  
