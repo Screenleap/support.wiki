@@ -28,7 +28,7 @@ This means that you have a firewall or proxy server that is preventing the Windo
   
 The ClickOnce app probably got corrupted. Delete the app from C:\Users\[username]\AppData\Local\Apps\2.0. The apps will be in folders with random alphanumeric characters. You can delete them all if you don't know which one to delete. Retry sharing your screen afterwards.  
   
-### I'm starting the Windows app from Internet Explorer and it is crashing on startup. It starts fine from other browsers  
+### I'm starting the Windows app from Internet Explorer and it is crashing on startup. It starts fine from other browsers. Why?  
 
 You should check to see if you have the Kensington Mouseworks app installed on their computer. Kensington Mouseworks has a bug that breaks all ClickOnce applications: http://blogs.msdn.com/b/winformsue/archive/2006/05/22/604103.aspx  
 
