@@ -13,11 +13,11 @@ If you are an API developer and you have set a time-out on your site to show an 
 When the Windows app is unable to start up, it will show you an error code consisting of three numbers separated by dashes. The numbers in the error code will help you to troubleshoot why the Windows app is not able to start up.
 
 The first number has the following meaning:  
-1 - Unable to start the ScreenShare.exe app.  
-2 - Unable to connect to the Screenleap servers using either direct connect or through a proxy  
-3 - Could not create a HTTP connection for checking the latest ScreenShare.exe version number or to download the ScreenShare.exe
-4 - Unable to replace the older ScreenShare.exe app with the newly-downloaded one.
-5 - Unable to download the newer ScreenShae.exe app.
+**1** - Unable to start the ScreenShare.exe app  
+**2** - Unable to connect to the Screenleap servers using either direct connect or through a proxy  
+**3** - Could not create a HTTP connection for checking the latest ScreenShare.exe version number or to download the ScreenShare.exe  
+**4** - Unable to replace the older ScreenShare.exe app with the newly-downloaded one  
+**5** - Unable to download the newer ScreenShae.exe app  
 
 The second number is the HTTP status code returned for the request that failed.
 
