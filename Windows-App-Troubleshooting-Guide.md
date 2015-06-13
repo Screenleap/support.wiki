@@ -21,15 +21,15 @@ The first number has the following meaning:
 
 The second number is the HTTP status code returned for the request that failed.
 
-**5-0-0** 
+**5-0-0**  
 Means that the Windows app was unable to connect to the Screenleap servers and download the Screenleap.exe or ScreenShare.exe so it wasn't able to start the screen share. 
 
-This can be caused by:
-* A proxy or firewall that is blocking access to our site
-* A misconfigured network 
-* The failure of the Windows app to detect the proxy setting
+This can be caused by:  
+* A proxy or firewall that is blocking access to our site  
+* A misconfigured network  
+* The failure of the Windows app to detect the proxy setting  
 
-**5-403-0**
+**5-403-0**  
 Means we weren't able to download the latest presenter app because an unauthorized response was returned. This could be because of a proxy misconfiguration.
 
 ### I am unable to start a screen share and I see "FATAL Failed to create session" in the app logs
