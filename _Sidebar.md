@@ -2,6 +2,8 @@
 
 [[Windows App Components|API: Windows-App-Components]]
 
+[[Customize Behavior|API: Customize-Behavior]]
+
 ### Troubleshooting
 
 [[Browser Extension|Browser Extension Troubleshooting Guide]]
