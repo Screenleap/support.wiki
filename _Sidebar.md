@@ -2,7 +2,7 @@
 
 [[Windows App Components|API: Windows-App-Components]]
 
-[[Customize Behavior|API: Customize-Behavior]]
+[[Windows App Installation Behavior|API: Windows-App-Installation-Behavior]]
 
 ### Troubleshooting
 
