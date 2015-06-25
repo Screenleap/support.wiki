@@ -1,6 +1,23 @@
-Welcome to the Screenleap support wiki! Please see below for solutions to common issues.
+Welcome to the Screenleap Support Wiki! Please see below for helpful API Integration info and solutions to common issues.
+## API
 
-## Troubleshooting - Presenter Apps
+***
+
+[[Windows App Components|API: Windows-App-Components]]
+
+[[Windows App Installation Behavior|API: Windows-App-Installation-Behavior]]
+
+## Troubleshooting
+
+***
+
+### Guides by Issue or Error:
+
+[[Unable to Start Screen Share|Unable to Start Screen Share]]
+
+[[Firewall and Proxy Issues|Firewall and Proxy Issues]]
+
+### Presenter App Guides:
 
 [[Browser Extension|Browser Extension Troubleshooting Guide]]
 
@@ -8,10 +25,9 @@ Welcome to the Screenleap support wiki! Please see below for solutions to common
 
 [[Windows App|Windows App Troubleshooting Guide]]
 
-## Troubleshooting - Viewer
+### Uninstall Guide:
+[[Remove Presenter App|Uninstall Presenter Apps]]
 
-[[Viewer|Viewer Troubleshooting Guide]]
+### Viewer Guide:
 
-## Troubleshooting - Network
-
-[[Firewall / Proxy Issues|Firewall and Proxy Issues]]
+[[Viewer Troubleshooting|Viewer Troubleshooting Guide]]
