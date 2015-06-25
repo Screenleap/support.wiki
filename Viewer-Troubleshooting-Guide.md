@@ -9,9 +9,7 @@ You need to allow outbound HTTP (port 80) and HTTPS (port 443) traffic.
 You need to allow the screenleap.com domain and all of its subdomains:  
 
 http://*.screenleap.com/*  
-https://*.screenleap.com/*  
-
-## API Issues
+https://*.screenleap.com/* 
 
 ### When I click on a link to an old viewer URL, I am told that the screen share could not be found. Shouldn't it report that the screen share has already ended?
 
