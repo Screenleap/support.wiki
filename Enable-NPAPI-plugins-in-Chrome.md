@@ -9,7 +9,7 @@
 on the "Settings & Preferences" link.
 5. Select "Java applet" for the "Share your screen using" option.
 6. Save your settings and then start a new screen share.
-7. If it doesn't work, look for the below icon in the right-side of browser toolbar:
+7. If it doesn't work, look for the below icon on the right-side of browser toolbar:
 
  ![plugin icon](https://github.com/Screenleap/support/blob/master/images/pluginPrompt.jpg?raw=true) 
 
