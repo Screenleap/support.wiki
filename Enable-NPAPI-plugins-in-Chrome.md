@@ -9,5 +9,5 @@
 on the "Settings & Preferences" link.
 5. Select "Java applet" for the "Share your screen using" option.
 6. Save your settings and then start a new screen share.
-7. If it doesn't work, click on this [[plugin icon|]] on the right-side of the browser toolbar and tell it to 'Always allow plugins on www.screenleap.com'
+7. If it doesn't work, click on this [[plugin icon|https://cloud.githubusercontent.com/assets/9301423/8380947/b8eb7b96-1bf6-11e5-93ca-f26b6a7cec12.jpg]] on the right-side of the browser toolbar and tell it to 'Always allow plugins on www.screenleap.com'
 
