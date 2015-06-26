@@ -8,13 +8,15 @@
 
 ### Guides by Issue or Error:
 
-[[Unable to Start Screen Share|Unable to Start Screen Share]]
-
 [[Firewall and Proxy Issues|Firewall and Proxy Issues]]
+
+[[Unable to Start Screen Share|Unable to Start Screen Share]]
 
 ### Presenter App Guides:
 
 [[Browser Extension|Browser Extension Troubleshooting Guide]]
+
+[[Java Applet|Java Applet Troubleshooting Guide]]
 
 [[Mac App|Mac App Troubleshooting Guide]]
 
