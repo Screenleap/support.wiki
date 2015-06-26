@@ -1,4 +1,4 @@
-*This page provides a temporary solution for using the Java Applet with Chrome browser. Google will fully remove plugin support in September, 2015, at which point these steps will no longer be valid. You can learn more about this change on our [[blog|http://blog.screenleap.com/2015/05/22/plugin-support-disabled-in-latest-version-of-google-chrome/]].*
+*This provides a temporary solution for using the Java Applet in Chrome browser. Google will fully remove plugin support in September 2015, at which point these steps will no longer be valid. You can learn more about this change on our [[blog|http://blog.screenleap.com/2015/05/22/plugin-support-disabled-in-latest-version-of-google-chrome/]].*
 
 ## Enable NPAPI plugins in Chrome #
 
