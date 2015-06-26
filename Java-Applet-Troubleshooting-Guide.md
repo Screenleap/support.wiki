@@ -5,8 +5,6 @@
 1. After signing in, move your cursor over the "Account" link on the top‑right corner of the page and click
 on the "Settings & Preferences" link. ![Account menu options](https://github.com/Screenleap/support/blob/master/images/accountMenu.jpg?raw=true)
 2. Select "Java applet" for the "Share your screen using" option.
- ![Settings and Preferences screen](https://github.com/Screenleap/support/blob/master/images/screensharePreferences.jpg?raw=true)
-
 3. Update your settings and then start a new screen share.
 
 ## Finding Windows Version and Java Version #
