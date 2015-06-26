@@ -15,6 +15,8 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Firewall and Proxy Issues|Firewall and Proxy Issues]]
 
+[[Java plugin disabled (Chrome browser)|Enable NPAPI plugins in Chrome]]
+
 [[Unable to Start Screen Share|Unable to Start Screen Share]]
 
 ### Presenter App Guides:
