@@ -10,7 +10,7 @@
 
 [[Firewall and Proxy Issues|Firewall and Proxy Issues]]
 
-[[Java Plugin Disabled (Chrome browser)|Enable NPAPI plugins in Chrome]]
+[[Java plugin disabled (Chrome browser)|Enable NPAPI plugins in Chrome]]
 
 [[Unable to Start Screen Share|Unable to Start Screen Share]]
 
