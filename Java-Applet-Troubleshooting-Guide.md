@@ -3,7 +3,7 @@
 ## How to Switch to Java Applet #
 
 1. After signing in, move your cursor over the "Account" link on the top‑right corner of the page and click
-on the "Settings & Preferences" link. ![Account menu options](https://github.com/Screenleap/support/blob/master/images/accountMenu.jpg?raw=true)
+on the "Settings & Preferences" link. ![Account menu options](https://github.com/Screenleap/support/blob/master/images/settingsPreferences.png?raw=true)
 2. Select "Java applet" for the "Share your screen using" option.
 3. Update your settings and then start a new screen share.
 
