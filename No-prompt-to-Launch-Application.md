@@ -10,9 +10,10 @@ If it doesn't appear, or you accidentally click on Do Nothing, you may need to r
 
 **In Chrome:**
 
-Quit Chrome completely. If there's any Chrome instances running, the reset steps will not work.
-Delete the "Local State" file in ~/.config/google-chrome.
-Launch Chrome and try sharing your screen again.
+1. Quit Chrome.
+2. Go to C:\Users\[username]\AppData\Local\Google\Chrome\User Data.
+3. Delete the "Local State" file.
+4. Start Chrome and try sharing again.
 
 **In Firefox:**
 
