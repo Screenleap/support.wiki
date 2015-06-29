@@ -11,7 +11,7 @@ on the "Settings & Preferences" link.
 6. Save your settings and then start a new screen share.
 7. If not working, click the below icon (with red X) on the right of the browser toolbar:
 
- ![plugin icon](https://github.com/Screenleap/support/blob/master/images/pluginPrompt.jpg?raw=true) 
+ ![plugin icon](https://github.com/Screenleap/support/blob/master/images/pluginBrowser.png?raw=true) 
 
 8. Click and tell it to **'Always allow plugins on www.screenleap.com'**
 
