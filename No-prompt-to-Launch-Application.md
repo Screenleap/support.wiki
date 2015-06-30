@@ -1,4 +1,4 @@
-## The prompt to Launch Application never appears #
+## The prompt to Launch Application never appears (Chrome browser)#
 
 ***
 
@@ -14,7 +14,3 @@ If it doesn't appear, or you accidentally click on Do Nothing, you may need to r
 2. Go to C:\Users\[username]\AppData\Local\Google\Chrome\User Data.
 3. Delete the "Local State" file.
 4. Start Chrome and try sharing again.
-
-**In Firefox:**
-
-**In Internet Explorer:**
