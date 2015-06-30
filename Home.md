@@ -17,6 +17,8 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Java plugin disabled (Chrome browser)|Enable NPAPI plugins in Chrome]]
 
+[[No Launch Application prompt (Chrome browser)|No prompt to Launch Application]]
+
 [[Unable to Start Screen Share|Unable to Start Screen Share]]
 
 ### Presenter App Guides:
