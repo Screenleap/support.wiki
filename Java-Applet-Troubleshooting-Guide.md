@@ -7,10 +7,14 @@ on the "Settings & Preferences" link. ![Account menu options](https://github.com
 2. Select "Java applet" for the "Share your screen using" option.
 3. Update your settings and then start a new screen share.
 
-## Finding Windows Version and Java Version #
+## Finding Windows Version #
 
 1. You can find your Windows version by clicking on "System" from the "Control Panel".
-2. You can find out what version of Java you are running by selecting "Java" from the "Control Panel", then
-clicking on the "Java" tab, and then on "View...".
-3. When Java is running, a console usually appears with logging messages. If you see it, copy any
-text that it shows and send it to us at support@screenleap.com if further investigation is needed.
+
+## Finding Java Version #
+
+Please see the wiki page on [[Find Java Version|Find Java Version]]
+
+## Access the Java console #
+
+Please see the wiki page on [[Show Java Console|Show Java Console]]
