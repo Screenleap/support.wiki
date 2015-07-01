@@ -32,3 +32,7 @@
 ### Viewer Guide:
 
 [[Viewer Troubleshooting|Viewer Troubleshooting Guide]]
+
+### Where to Find:
+
+[[View Network Information|View Network Information]]
