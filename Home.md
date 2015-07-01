@@ -40,4 +40,8 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 ### Where to Find:
 
+[[Java Console|Show Java Console]]
+
+[[Java Version|Find Java Version]]
+
 [[View Network Information|View Network Information]]
