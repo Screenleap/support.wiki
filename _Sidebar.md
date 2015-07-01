@@ -39,4 +39,4 @@
 
 [[Java Version|Find Java Version]]
 
-[[View Network Information|View Network Information]]
+[[Network Information|View Network Information]]
