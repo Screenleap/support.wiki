@@ -14,7 +14,7 @@
 3. Follow the instructions to Refresh in the Network screen that appears. You should see something like this:
 ![Example of Network Info for Screenleap home page in Firefox](https://github.com/Screenleap/support/blob/master/images/firefoxNetworkScreenleapExample.png?raw=true)
 
-
+***
 ###Chrome###
 ***
 
