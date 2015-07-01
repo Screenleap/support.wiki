@@ -44,4 +44,4 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Java Version|Find Java Version]]
 
-[[View Network Information|View Network Information]]
+[[Network Information|View Network Information]]
