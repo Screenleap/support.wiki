@@ -37,3 +37,7 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 ### Viewer Guide:
 
 [[Viewer Troubleshooting|Viewer Troubleshooting Guide]]
+
+### Where to Find:
+
+[[View Network Information|View Network Information]]
