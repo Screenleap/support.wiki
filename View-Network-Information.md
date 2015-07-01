@@ -2,7 +2,8 @@
 
 ***
 
-**Firefox**
+###Firefox###
+***
 
 1. Click on the Firefox menu (three horizontal bars icon):
 ![Where to find Firefox Menu](https://github.com/Screenleap/support/blob/master/images/firefoxMenu.png?raw=true)
@@ -14,7 +15,8 @@
 ![Example of Network Info for Screenleap home page in Firefox](https://github.com/Screenleap/support/blob/master/images/firefoxNetworkScreenleapExample.png?raw=true)
 
 
-**Chrome**
+###Chrome###
+***
 
 1. Click on the Chrome menu (three horizontal bars icon):
 ![Where to find Chrome menu](https://github.com/Screenleap/support/blob/master/images/chromeMenu.png?raw=true)
