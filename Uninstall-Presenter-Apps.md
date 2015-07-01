@@ -23,7 +23,11 @@ Below are instructions for completely removing the presenter apps so you can tes
 1. Delete the **ScreenShare.app** app from the **~/Applications** directory.  
 2. Delete the **__aa** cookie.  
 
-## Windows App
+## Windows App 
+
+1. Delete the **C:\Users\[username]\AppData\Local\Screenleap** directory.  
+
+## Windows App (API)
 
 1. Delete the **C:\Users\[username]\AppData\Local\ScreenShare** directory.  
 2. Delete the **__aa** cookie.  
