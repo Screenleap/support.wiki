@@ -1,5 +1,7 @@
-test
-123![Flow Chart to resolve Unable to Start Screen Share error](https://github.com/Screenleap/support/blob/master/images/notAbleToStartFlowChart.jpg?raw=true)456
-789
+## Unable to Start Screen Share (Flow Chart) #
 
-end
+![First segment of flow chart](https://github.com/Screenleap/support/blob/master/images/1notAbleToStartFlowChart.jpg?raw=true) Here's a link to fix that!
+![Second segment of flow chart](https://github.com/Screenleap/support/blob/master/images/2notAbleToStartFlowChart.jpg?raw=true) "Click here!"
+![Third segment of flow chart](https://github.com/Screenleap/support/blob/master/images/3notAbleToStartFlowChart.jpg?raw=true) Share your screen now!
+
+If you still need assistance starting your screen share . . .
