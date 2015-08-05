@@ -24,3 +24,8 @@ You can disable the automatic attempt to start the screen share by making the fo
 You can change the delay from the time of the automatic attempt to start the screen share using the custom protocol handler and the error message being displayed by making the following JavaScript call:  
   
 `screenleap.setOptions({showScreenShareStartErrorDelay:20000});`  
+
+## How can I tell if a screen share start attempt is being made using ClickOnce?
+
+If you look in the screenleapstart.log or screensharestart.log, you will see C:\Users\[username]\AppData\Local\Apps\2.0\ around the second line of the log file.  
+
