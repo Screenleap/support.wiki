@@ -7,6 +7,8 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Windows App Installation Behavior|API: Windows-App-Installation-Behavior]]
 
+[[Windows App Behavior|API: Windows-App-Behavior]]
+
 ## Troubleshooting
 
 ***
