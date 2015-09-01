@@ -12,4 +12,4 @@ The presenter app will check for new versions of itself:
 
 ### What will happen if a user attempts to start a screen share while the presenter app is updating itself?  
 
-The share will not be successful. When updating the presenter app, we will show the "Updating app..." dialog. No screen shares will be allowed to be started during the update and the presenter app will not respond to requests to start the screen share. Once the app has been updated, it will be restarted. It will then respond to new screen share requests at that point.
+The share will not be successful. When updating the presenter app, we will show the "Updating app..." dialog. No screen shares will be allowed to be started during the update and the presenter app will not respond to requests to start the screen share. Once the app has been updated, it will be restarted. It will then respond to new screen share requests at that point.  
