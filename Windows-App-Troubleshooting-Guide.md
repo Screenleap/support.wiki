@@ -17,7 +17,7 @@ You can determine if a user has successfully installed the Windows app by lookin
 
 3. Determine if the starter app is able to successfully connect to the Screenleap site.  
 
- TODO  
+ Look in screensharestart.log (API) or screenleapstart.log (Screenleap) log file for the text "Successfully connected to http://www.screenleap.com".  
 
 4. Determine if the user has successfully allowed permission to use the custom protocol handler.  
 
