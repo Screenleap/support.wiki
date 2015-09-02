@@ -15,9 +15,9 @@ You can determine if a user has successfully installed the Windows app by lookin
 
  The installer app should automatically start the starter app once the installation has completed. You can determine whether the starter app has successfully started by looking for the screensharestart.log (API) or screenleapstart.log (Screenleap) log files in the installation directory.  
 
-3. Determine if the starter app is able to successfully connect to the Screenleap site.  
+3. Determine if the starter app is able to successfully connect to the Screenleap site directly or through a proxy.  
 
- Look in screensharestart.log (API) or screenleapstart.log (Screenleap) log file for the text "Successfully connected to http://www.screenleap.com".  
+ Look in screensharestart.log (API) or screenleapstart.log (Screenleap) log file for the text "Successfully connected to http://www.screenleap.com". If the user doesn't see the text and you are behind a proxy, then it is likely a proxy configuration issue. It could also be a network issue. You can differentiate the two by asking the user to go to http://www.screenleap.com in his/her browser. If the user can access the site using the browser, then it is likely a proxy issue.  
 
 4. Determine if the user has successfully allowed permission to use the custom protocol handler.  
 
