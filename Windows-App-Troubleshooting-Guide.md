@@ -1,5 +1,11 @@
 ## Installation Issues
 
+You can determine if a user has successfully installed the Windows app by looking for the following directory:
+
+**API:** C:\Users\[username]\AppData\Local\ScreenShare
+
+**Screenleap:** C:\Users\[username]\AppData\Local\Screenleap
+
 ## Startup Issues
 
 ### The Windows app is taking a long time to start.
