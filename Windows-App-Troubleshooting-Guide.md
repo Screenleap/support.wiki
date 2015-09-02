@@ -13,7 +13,7 @@ You can determine if a user has successfully installed the Windows app by lookin
 1. Determine if the user has installed the Windows app (see above).  
 2. Determine if the starter app has successfully started.  
 
-The installer app should automatically start the starter app once the installation has completed. You can determine whether the starter app has successfully started by looking for the screensharestart.log (API) or screenleapstart.log (Screenleap) log files in the installation directory.  
+ The installer app should automatically start the starter app once the installation has completed. You can determine whether the starter app has successfully started by looking for the screensharestart.log (API) or screenleapstart.log (Screenleap) log files in the installation directory.  
 
 3. Determine if the starter app is able to successfully connect to the Screenleap site.  
 
