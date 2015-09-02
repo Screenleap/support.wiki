@@ -17,13 +17,13 @@ You can determine if a user has successfully installed the Windows app by lookin
 
 3. Determine if the starter app is able to successfully connect to the Screenleap site directly or through a proxy.  
 
- Look in screensharestart.log (API) or screenleapstart.log (Screenleap) log file for the text "Successfully connected to http://www.screenleap.com". If the user doesn't see the text and you are behind a proxy, then it is likely a proxy configuration issue. It could also be a network issue. You can differentiate the two by asking the user to go to http://www.screenleap.com in his/her browser. If the user can access the site using the browser, then it is likely a proxy issue.  
+ Look in screensharestart.log (API) or screenleapstart.log (Screenleap) log file for the text **"Successfully connected to http://www.screenleap.com"**. If the user doesn't see the text and you are behind a proxy, then it is likely a proxy configuration issue. It could also be a network issue. You can differentiate the two by asking the user to go to http://www.screenleap.com in his/her browser. If the user can access the site using the browser, then it is likely a proxy issue.  
 
 4. Determine if the user has successfully allowed permission to use the custom protocol handler.  
 
  Once you have determined that the user has installed the Windows app (see above), the next step is to determine if the user has successfully allowed permission to use the custom protocol handler. You can determine this by checking the screensharestart.log (API) or screenleapstart.log file in the installation directory for something like the following:  
 
- args[1] = screenshare:123456789  
+ **args[1] = screenshare:123456789**  
 
 5. Determine if the presenter app is successfully started by the starter app.  
 
@@ -31,13 +31,11 @@ You can determine if a user has successfully installed the Windows app by lookin
 
 6. Determine if the presenter app is able to successsfully connect to the app server.
 
- You can determine if the presenter app was able to successfully connect to the app server by looking for the following in the screenshare.log (API) or screenleap.log (Screenleap) log file:  
-
- Presenter connect succeeded  
+ You can determine if the presenter app was able to successfully connect to the app server by looking for the **"Presenter connect succeeded"** text in the screenshare.log (API) or screenleap.log (Screenleap) log file.  
 
 7. Determine if the viewer is able to view the screen share.  
 
- You can go to the viewer URL in a browser to see if you can see the screen shared by the presenter. Please be aware that it will show "Waiting for presenter..." if the presenter has started the screen share in a paused state. Once the presenter unpauses the screen share, the viewer should be able to view the shared screen.  
+ You can go to the viewer URL in a browser to see if you can see the screen shared by the presenter. Please be aware that it will show **"Waiting for presenter..."** if the presenter has started the screen share in a paused state. Once the presenter unpauses the screen share, the viewer should be able to view the shared screen.  
 
 ### The Windows app is taking a long time to start.
 
