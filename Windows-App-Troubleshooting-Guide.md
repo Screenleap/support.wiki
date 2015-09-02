@@ -8,6 +8,37 @@ You can determine if a user has successfully installed the Windows app by lookin
 
 ## Startup Issues
 
+### General Troubleshooting
+
+1. Determine if the user has installed the Windows app (see above).  
+2. Determine if the starter app has successfully started.  
+
+The installer app should automatically start the starter app once the installation has completed. You can determine whether the starter app has successfully started by looking for the screensharestart.log (API) or screenleapstart.log (Screenleap) log files in the installation directory.  
+
+3. Determine if the starter app is able to successfully connect to the Screenleap site.  
+
+TODO  
+
+4. Determine if the user has successfully allowed permission to use the custom protocol handler.  
+
+Once you have determined that the user has installed the Windows app (see above), the next step is to determine if the user has successfully allowed permission to use the custom protocol handler. You can determine this by checking the screensharestart.log (API) or screenleapstart.log file in the installation directory for something like the following:  
+
+args[1] = screenshare:123456789  
+
+5. Determine if the presenter app is successfully started by the starter app.  
+
+If the screenshare.log (API) or screenleap.log (Screenleap) log files are present in the installation directory, then it means that the presenter app has been successfully started.
+
+6. Determine if the presenter app is able to successsfully connect to the app server.
+
+You can determine if the presenter app was able to successfully connect to the app server by looking for the following in the screenshare.log (API) or screenleap.log (Screenleap) log file:  
+
+Presenter connect succeeded  
+
+7. Determine if the viewer is able to view the screen share.  
+
+You can go to the viewer URL in a browser to see if you can see the screen shared by the presenter. Please be aware that it will show "Waiting for presenter..." if the presenter has started the screen share in a paused state. Once the presenter unpauses the screen share, the viewer should be able to view the shared screen.  
+
 ### The Windows app is taking a long time to start.
 
 Each time the Windows app starts up, it checks to see if there is a new version. If there is, it will update itself before starting the screen share. If you are on a congested network or have a slow Internet connection, it may take a long time for the screen share to start up. The screen share will eventually start up however if this is the issue. 
