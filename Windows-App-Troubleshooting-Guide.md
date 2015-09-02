@@ -2,9 +2,9 @@
 
 You can determine if a user has successfully installed the Windows app by looking for the following directory:
 
-**API:** C:\Users\_[username]_\AppData\Local\ScreenShare
+**API:** C:\Users\\_[username]_\AppData\Local\ScreenShare  
 
-**Screenleap:** C:\Users\_[username]_\AppData\Local\Screenleap
+**Screenleap:** C:\Users\\_[username]_\AppData\Local\Screenleap  
 
 ## Startup Issues
 
