@@ -15,9 +15,9 @@ https://*.screenleap.com/*
 
 Unfortunately, because we re-use screen share codes after a period of time, it is not possible for us to determine if an old viewer URL is for a screen share that has already ended or whether it doesn't exist.
 
-### What are the scenarios in which we would switch over from using WebSockets to image src load for a viewer?
+### What are the scenarios in which a viewer would be switched from using WebSockets to image src load for a viewer?
 
-There are two scenarios in which we will switch a viewer from using WebSockets to image src load:  
+There are two scenarios in which a viewer would be switched from using WebSockets to image src load:  
 * The viewer page is attempting to make an image WebSocket connection to the app server and isn't able to successfully do so for more than 15 seconds.
 * The viewer page attempts to reconnect to the app server using a WebSocket connection and fails to get to the OPEN state after 5 attempts
 * A screen share has multiple viewers and the app server sees that a viewer has more than 10 queued diffs
