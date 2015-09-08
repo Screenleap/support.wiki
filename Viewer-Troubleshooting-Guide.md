@@ -14,3 +14,12 @@ https://*.screenleap.com/*
 ### When I click on a link to an old viewer URL, I am told that the screen share could not be found. Shouldn't it report that the screen share has already ended?
 
 Unfortunately, because we re-use screen share codes after a period of time, it is not possible for us to determine if an old viewer URL is for a screen share that has already ended or whether it doesn't exist.
+
+### What are the scenarios in which we would switch over from using WebSockets to image src load for a viewer?
+
+There are two scenarios in which we will switch a viewer from using WebSockets to image src load:  
+* The viewer page is attempting to make an image WebSocket connection to the app server and isn't able to successfully do so for more than 15 seconds.
+* The viewer page attempts to reconnect to the app server using a WebSocket connection and fails to get to the OPEN state after 5 attempts
+* A screen share has multiple viewers and the app server sees that a viewer has more than 10 queued diffs
+* The app server sees that a viewer's average lag time is more than 10 seconds
+* The app server sees that a viewer's average lag time falls outside a standard deviation of the average lag time
