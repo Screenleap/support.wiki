@@ -6,6 +6,8 @@ The initial installation process is as follows:
 5. Once the custom protocol handler is activated after the app has been installed, a dialog is shown to the user asking for permission to start the app using the custom protocol handler.  
 6. After the user gives permission, the screen share is started.  
 7. If the screen share has not started after a 20-second delay from the automatic attempt to start the screen share using custom protocol handler, then the screenShareStartError callback is called to show an error message to the user.  
+8. The presenter app will delete the installer app in the background after the screen share has started.  
+
   
 ## How do I increase the delay before the download of the installer app and the automatic attempt to start the screen share using the custom protocol handler?  
   
