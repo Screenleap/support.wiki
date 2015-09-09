@@ -1,4 +1,4 @@
-You can use the following URLs to help make testing easier:  
+You can use the following URLs to assist with testing:  
 
 **http://www.screenleap.com/installed**  
 Adds the cookie that identifies the Screenleap presenter app as being installed  
