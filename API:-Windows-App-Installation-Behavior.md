@@ -37,8 +37,8 @@ If you want to have a discrete download/installation step followed by a discrete
 
 1. Start the download by calling:  
 
-`screenleap.downloadNativeApp();`  
+   `screenleap.downloadNativeApp();`  
 
 2. After the user has downloaded and installed the app, make the following call to start the screen share:  
 
-`screenleap.startSharing(...);`  
+   `screenleap.startSharing(...);`  
