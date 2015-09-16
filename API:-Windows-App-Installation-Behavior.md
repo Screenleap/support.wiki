@@ -31,3 +31,14 @@ You can change the delay from the time of the automatic attempt to start the scr
 
 If you look in the screenleapstart.log or screensharestart.log, you will see C:\Users\[username]\AppData\Local\Apps\2.0\ around the second line of the log file.  
 
+## How can I separate out the download/installation process from the start process?
+
+If you want to have a discrete download/installation step followed by a discrete start step, you can do the following:  
+
+1. Start the download by calling:  
+
+`screenleap.downloadNativeApp();`
+
+2. After the user has downloaded and installed the app, make the following call to start the screen share:  
+
+`screenleap.startSharing(...);`
