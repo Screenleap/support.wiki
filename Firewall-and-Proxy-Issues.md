@@ -5,3 +5,5 @@ You need to allow HTTP (port 80) and HTTPS (port 443) traffic from all screenlea
 http://*.screenleap.com/*  
 https://*.screenleap.com/*  
 
+http://*.cloudfront.net/*  
+https://*.cloudfront.net/*  
