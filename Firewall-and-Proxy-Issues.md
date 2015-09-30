@@ -2,8 +2,9 @@
 
 You need to allow HTTP (port 80) and HTTPS (port 443) traffic from all screenleap.com subdomains:  
 
-http://*.screenleap.com/*  
-https://*.screenleap.com/*  
+http://\*.screenleap.com/\*  
+https://\*.screenleap.com/\*  
 
-http://*.cloudfront.net/*  
-https://*.cloudfront.net/*  
+http://\*.cloudfront.net/\*  
+https://\*.cloudfront.net/\*  
+
