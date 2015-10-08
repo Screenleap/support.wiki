@@ -42,3 +42,5 @@ If you want to have a discrete download/installation step followed by a discrete
 2. After the user has downloaded and installed the app, make the following call to start the screen share:  
 
    `screenleap.startSharing(...);`  
+
+   If you have already initiated the download in a previous call, you can force the download to not happen in `screenleap.startSharing(...)` by passing `{appInstalled: true}` for the `options` parameter.  
