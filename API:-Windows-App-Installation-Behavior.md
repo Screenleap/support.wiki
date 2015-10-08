@@ -45,4 +45,4 @@ If you want to have a discrete download/installation step followed by a discrete
 
    If you have already initiated the download in a previous call, you can force the download to not happen during the `screenleap.startSharing(...)` call by passing `{appInstalled: true}` for the `options` parameter.  
 
-      `screenleap.startSharing(..., ..., ..., {appInstalled: true});`  
+      `screenleap.startSharing('NATIVE', screenShareData, callbacks, {appInstalled: true});`  
