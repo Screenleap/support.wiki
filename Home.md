@@ -9,6 +9,10 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Windows App Behavior|API: Windows-App-Behavior]]
 
+## Integration
+
+[[Screen Share Lifecycle|Screen-Share-Lifecycle]]
+
 ## Troubleshooting
 
 ***
