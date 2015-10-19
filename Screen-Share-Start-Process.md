@@ -1,0 +1,1 @@
+After you have made the API request to start the screen share and received the screenShareData in the results, the next step is to call screenleap.startSharing(presenterAppType, screenShareData, callback options) to start the screen share.
