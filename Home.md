@@ -5,6 +5,8 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Screen Share Startup Process|Screen-Share-Startup-Process]]
 
+[[Mac App Behavior|API: Mac-App-Behavior]]
+
 [[Windows App Components|API: Windows-App-Components]]
 
 [[Windows App Installation Behavior|API: Windows-App-Installation-Behavior]]
