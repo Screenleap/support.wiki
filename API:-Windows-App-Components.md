@@ -27,3 +27,7 @@ Once ScreenShare.exe starts, it will do the following:
 The MSI installer can be used to facilitate enterprise-wide installation of the ScreenShare.exe app.  
 
 The latest MSI installer can be downloaded from http://www.screenleap.com/installer/win/msi.  
+
+To silent install, run:  
+
+`msiexec.exe /i ScreenShare.msi /qn`
