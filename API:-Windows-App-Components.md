@@ -21,3 +21,9 @@ Once ScreenShare.exe starts, it will do the following:
 1. It tries to establish a connection to the Screenleap site either directly of by auto-detecting the proxy settings.  
 2. Connect to the app server and start the screen share.  
 3. In the background, it will check to see if ScreenShareStart.exe is the latest. If it isn't it will download the latest version so that it is available for the next screen share.  
+
+### MSI Installer ###
+
+The MSI installer can be used to facilitate enterprise-wide installation of the ScreenShare.exe app.  
+
+The latest MSI installer can be downloaded from http://www.screenleap.com/installer/win/msi.  
