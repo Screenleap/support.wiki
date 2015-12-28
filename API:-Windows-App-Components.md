@@ -30,4 +30,4 @@ The latest MSI installer can be downloaded from http://www.screenleap.com/instal
 
 To silent install, run:  
 
-`msiexec.exe /i ScreenShare.msi /qn`
+`msiexec.exe /i ScreenShare.msi WEB_URL="[WEB PAGE TO OPEN AFTER INSTALLATION]" /qn`
