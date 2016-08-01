@@ -1,5 +1,9 @@
 ## FAQ
 
+### Screen share console appearance
+
+* The Company name that you specify in your Developer Account is shown at the top of the console, unless the 'Show Screenleap Branding' presenter option is checked. You can further customize the appearance of the console using the 'Hide stop button', 'Hide pause button', and 'Hide screen toggle' options.
+
 ### What is the expected behavior when setting the **openWholeScreen**, **openInRectangleMode**, and rectangle position (**rectangleXPOs**, **rectangleYPos**, **rectangleWidth**, and **rectangleHeight**) presenter options when creating a screen share through the API?
 
 * If you use **OpenWholeScreen=true**, the new screen share starts in entire screen regardless of last setting used.  
