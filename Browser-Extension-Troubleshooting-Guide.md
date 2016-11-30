@@ -6,17 +6,17 @@ Please take a look at line 50-64 of the source for https://www.screenleap.com/in
 
 ```
 addOnload(function() {  
-    showDialog('#checkingConfigurationDialog', false);  
+    // show "Checking configuration" dialog
     screenleap.checkIsExtensionEnabled(function() {  
-        closeModals(false);  
-        showOnlyDiv('extensionAlreadyEnabled');  
+        // 1. Hide "Checking configuration" dialog
+        // 2. Show UI when extension is enabled.
     }, function() {  
         screenleap.checkIsExtensionInstalled(function() {  
-            closeModals(false);  
-            showOnlyDiv('extensionNotEnabled');  
+            // 1. Hide "Checking configuration" dialog
+            // 2. Show UI for when the extension is installed but not enabled. 
         }, function() {  
-            closeModals(false);  
-            showOnlyDiv('installExtension');  
+            // 1. Hide "Checking configuration" dialog
+            // 2. Show UI for installing browser extension
         });  
     });  
 });  
