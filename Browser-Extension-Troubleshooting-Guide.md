@@ -22,6 +22,10 @@ addOnload(function() {
 });  
 ```
 
+## How do I install the browser extension on the presenter's computer if it's not installed?
+
+If you detect that your user does not have the extension installed, you can redirect the user to https://www.screenleap.com/install-extension?redirectUrl=[REDIRECT URL], which initiate the installation of the browser extension. Replace *[REDIRECT_URL]* with the URL of the page you want the user redirected to after the extension is installed. 
+
 # Startup Issues
 
 # General Troubleshooting
