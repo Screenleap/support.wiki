@@ -4,21 +4,22 @@
 
 Please take a look at line 50-64 of the source for https://www.screenleap.com/install-extension for an example implementation. An example integration is:  
 
-`    addOnload(function() {`  
-        `showDialog('#checkingConfigurationDialog', false);`  
-        `screenleap.checkIsExtensionEnabled(function() {`  
-            `closeModals(false);`  
-            `showOnlyDiv('extensionAlreadyEnabled');`  
-        `}, function() {`  
-            `screenleap.checkIsExtensionInstalled(function() {`  
-                `closeModals(false);`  
-                `showOnlyDiv('extensionNotEnabled');`  
-            `}, function() {`  
-                `closeModals(false);`  
-                `showOnlyDiv('installExtension');`  
-            `});`  
-        `});`  
-    `});`  
+`    addOnload(function() {   
+        showDialog('#checkingConfigurationDialog', false);  
+        screenleap.checkIsExtensionEnabled(function() {  
+            closeModals(false);  
+            showOnlyDiv('extensionAlreadyEnabled');  
+        }, function() {  
+            screenleap.checkIsExtensionInstalled(function() {  
+                closeModals(false);  
+                showOnlyDiv('extensionNotEnabled');  
+            }, function() {  
+                closeModals(false);  
+                showOnlyDiv('installExtension');  
+            });  
+        });  
+    });  
+`
 
 # Startup Issues
 
