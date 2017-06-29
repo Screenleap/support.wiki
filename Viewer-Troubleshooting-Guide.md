@@ -33,7 +33,7 @@ The issue is likely due to the fact that the web and API web servers gets killed
 
 or:
 
-No 'Access-Control-Allow-Origin' header is presenter on the requested resource. Origin is therefore not allowed access. The response had the HTTP status code 403.
+`No 'Access-Control-Allow-Origin' header is presenter on the requested resource. Origin is therefore not allowed access. The response had the HTTP status code 403.`
 
 The fix is to update the web servers to get the latest code. The cache will also need to be cleared for the affected browsers.
 
