@@ -24,3 +24,16 @@ There are two scenarios in which a viewer would be switched from using WebSocket
 * A screen share has multiple viewers and the app server sees that a viewer has more than 10 queued diffs.
 * The app server sees that a viewer's average lag time is more than 10 seconds.
 * The app server sees that a viewer's average lag time falls outside a standard deviation of the average lag time.
+
+# On staging, the viewer gets stuck on "Loading screen...". How can I fix?
+
+The issue is likely due to the fact that the web and API web servers gets killed on a daily basis to test auto-recovery. The new servers has old code, which is being cached on the web browser when you access it. If you open the browser console, you will also likely see the following:
+
+`SCRIPT438: Object doesn't support property or method 'connect' viewer-v2.js, line 190 character 9`
+
+or:
+
+No 'Access-Control-Allow-Origin' header is presenter on the requested resource. Origin is therefore not allowed access. The response had the HTTP status code 403.
+
+The fix is to update the web servers to get the latest code. The cache will also need to be cleared for the affected browsers.
+
