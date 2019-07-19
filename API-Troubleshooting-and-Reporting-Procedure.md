@@ -6,6 +6,6 @@
 
 **1. Is the user using the latest presenter app?**
 
-Ask the user to upgrade to the latest version of the presenter app.
+If not, ask the user to upgrade to the [latest version](https://api.screenleap.com/versions) of the presenter app and see if the issue persists.
 
 ## FAQ
