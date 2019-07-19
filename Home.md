@@ -15,17 +15,13 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Windows App Behavior|API: Windows-App-Behavior]]
 
-## Troubleshooting
+### Troubleshooting
 
-[[Troubleshooting and Reporting Procedure|API-Troubleshooting-and-Reporting-Procedure]]
+[[API Troubleshooting and Reporting Procedure|API-Troubleshooting-and-Reporting-Procedure]]
 
 ### Guides by Issue or Error:
 
 [[Firewall and Proxy Issues|Firewall and Proxy Issues]]
-
-[[Java plugin disabled (Chrome browser)|Enable NPAPI plugins in Chrome]]
-
-[[No Launch Application prompt (Chrome browser)|No prompt to Launch Application]]
 
 [[Unable to Start Screen Share|Unable to Start Screen Share]]
 
