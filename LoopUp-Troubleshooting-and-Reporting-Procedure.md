@@ -4,7 +4,7 @@
 
 ### Presenter Apps
 
-**1. Is the user using the latest presenter app? **
+**1. Is the user using the latest presenter app?**
 
 Ask the user to upgrade to the latest version of the presenter app.
 
