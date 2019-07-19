@@ -17,7 +17,7 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 ## Troubleshooting
 
-***
+[[LoopUp Troubleshooting and Reporting Procedure]]
 
 ### Guides by Issue or Error:
 
