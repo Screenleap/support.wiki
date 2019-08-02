@@ -14,5 +14,5 @@ If not, ask the user to upgrade to the [latest version](https://api.screenleap.c
 
 Block the following URLs using your firewall: 
 
-**Mac:** https://api.screenleap.com/native/mac/version
+**Mac:** https://api.screenleap.com/native/mac/version  
 **Windows:** https://api.screenleap.com/share/win/version
