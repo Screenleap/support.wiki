@@ -16,3 +16,7 @@ Block the following URLs using your firewall:
 
 **Mac:** https://api.screenleap.com/native/mac/version  
 **Windows:** https://api.screenleap.com/share/win/version
+
+**2. Does the presenter auto-update itself if installed using the MSI installer?**
+
+No, the presenter app will not auto-update itself if installed using the MSI installer. It must be updated manually by using a newer MSI installer.
