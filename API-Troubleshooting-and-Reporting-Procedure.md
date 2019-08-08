@@ -20,3 +20,8 @@ Block the following URLs using your firewall:
 **2. Does the presenter auto-update itself if installed using the MSI installer?**
 
 No, the presenter app will not auto-update itself if installed using the MSI installer. It must be updated manually by using a newer MSI installer.
+
+**3. How do I disable auto-update when the presenter app is installed using the regular (non-MSI) installer?**
+
+You can disable auto-update by setting "enabled" in "HKEY_CLASS_ROOT\Software\ScreenShare\autoUpdate" to "false".
+
