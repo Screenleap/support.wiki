@@ -29,13 +29,12 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Browser Extension|Browser Extension Troubleshooting Guide]]
 
-[[Java Applet|Java Applet Troubleshooting Guide]]
-
 [[Mac App|Mac App Troubleshooting Guide]]
 
 [[Windows App|Windows App Troubleshooting Guide]]
 
 ### Uninstall Guide:
+
 [[Remove Presenter App|Uninstall Presenter Apps]]
 
 ### Viewer Guide:
@@ -43,9 +42,5 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 [[Viewer Troubleshooting|Viewer Troubleshooting Guide]]
 
 ### Where to Find:
-
-[[Java Console|Show Java Console]]
-
-[[Java Version|Find Java Version]]
 
 [[Network Information|View Network Information]]
