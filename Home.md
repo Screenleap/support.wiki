@@ -15,6 +15,10 @@ Welcome to the Screenleap Support Wiki! Please see below for helpful API Integra
 
 [[Windows App Behavior|API: Windows-App-Behavior]]
 
+### Testing
+
+[[Testing Presenter Apps On API Standby Servers|Testing-Presenter-Apps-On-API-Standby-Servers]]
+
 ### Troubleshooting
 
 [[API Troubleshooting and Reporting Procedure|API-Troubleshooting-and-Reporting-Procedure]]
